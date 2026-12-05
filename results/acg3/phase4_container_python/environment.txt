@@ -1,0 +1,5 @@
+Python: 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+Platform: Linux-6.18.64-x86_64-with-glibc2.41
+PySAT: not used
+Options: Namespace(output=PosixPath('/mnt/data/phase4_patch/results/acg3/phase4_container_python'), repeats=5, cap=3000, python_only=True, smoke=False)
+Python node cap: 3000; native solvers uncapped; no common wall timeout.

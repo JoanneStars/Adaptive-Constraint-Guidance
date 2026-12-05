@@ -1,0 +1,5 @@
+Python: 3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]
+Platform: Windows-11-10.0.26300-SP0
+PySAT: 1.9.dev25
+Options: Namespace(output=WindowsPath('results/acg3/phase4_windows_smoke'), repeats=2, cap=3000, python_only=False, smoke=True)
+Python node cap: 3000; native solvers uncapped; no common wall timeout.
