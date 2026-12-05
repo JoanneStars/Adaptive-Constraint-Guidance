@@ -1,0 +1,4 @@
+3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+Linux-6.18.64-x86_64-with-glibc2.41
+Namespace(manifest=None, output=PosixPath('/mnt/data/acg4_patch/results/acg4/fresh_container'), repeats=3, timeout=0.25, cap=100000, fresh=True)
+Cooperative deadline, not hard process timeout; common recursive visit cap. Reference labels not proof-certified.

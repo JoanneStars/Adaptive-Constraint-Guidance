@@ -1,0 +1,4 @@
+mode,instances,completed,wrong_trials,timeout_trials,budget_trials,median_all_ms,paired,speedup_vs_occurrence,median_decisions_completed
+occurrence,88,88,0,0,0,0.79085,88,1.0,10.5
+static,88,88,0,0,0,0.7021999999999999,88,1.090603021979152,16.0
+adaptive,88,88,0,0,0,0.6951,88,1.1145409854972175,16.0
