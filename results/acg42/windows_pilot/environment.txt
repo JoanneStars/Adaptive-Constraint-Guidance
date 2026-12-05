@@ -1,0 +1,4 @@
+3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]
+Windows-11-10.0.26300-SP0
+Namespace(smoke=False, output=WindowsPath('results/acg42/windows_pilot'), repeats=5, timeout=0.25, cap=100000)
+Cooperative deadline; reference DPLL not proof certified.
