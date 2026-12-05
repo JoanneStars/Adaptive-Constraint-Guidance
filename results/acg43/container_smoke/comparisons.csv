@@ -1,0 +1,16 @@
+family,candidate,control,unique_instances,paired,wins,losses,ties,unresolved,median_ratio,ci_low,ci_high,sign_p,holm_p
+mixed,dual_wu_static,count_static,4,4,3,1,0,0,0.7291666666666667,0.6,1.2857142857142858,0.625,1.0
+mixed,dual_wu_static,dual_ww_static,4,4,1,0,3,0,1.0,0.5555555555555556,1.0,1.0,1.0
+mixed,dual_wu_adaptive,dual_wu_static,4,4,0,0,4,0,1.0,1.0,1.0,1.0,1.0
+mixed,dual_wu_static,jw_dynamic,4,4,1,2,1,0,1.125,0.625,1.2857142857142858,1.0,1.0
+mixed,dual_wu_static,moms_dynamic,4,4,1,2,1,0,1.1428571428571428,0.8333333333333334,1.6666666666666667,1.0,1.0
+uniform,dual_wu_static,count_static,4,4,0,0,4,0,1.0,1.0,1.0,1.0,1.0
+uniform,dual_wu_static,dual_ww_static,4,4,0,0,4,0,1.0,1.0,1.0,1.0,1.0
+uniform,dual_wu_adaptive,dual_wu_static,4,4,0,2,2,0,1.0625,1.0,1.1666666666666667,0.5,1.0
+uniform,dual_wu_static,jw_dynamic,4,4,2,2,0,0,1.011111111111111,0.7142857142857143,1.3333333333333333,1.0,1.0
+uniform,dual_wu_static,moms_dynamic,4,4,2,2,0,0,1.0384615384615385,0.5,1.7142857142857142,1.0,1.0
+structured,dual_wu_static,count_static,4,4,0,0,4,0,1.0,1.0,1.0,1.0,1.0
+structured,dual_wu_static,dual_ww_static,4,4,0,0,4,0,1.0,1.0,1.0,1.0,1.0
+structured,dual_wu_adaptive,dual_wu_static,4,4,0,0,4,0,1.0,1.0,1.0,1.0,1.0
+structured,dual_wu_static,jw_dynamic,4,4,1,0,3,0,1.0,0.7692307692307693,1.0,1.0,1.0
+structured,dual_wu_static,moms_dynamic,4,4,1,0,3,0,1.0,0.7692307692307693,1.0,1.0,1.0
