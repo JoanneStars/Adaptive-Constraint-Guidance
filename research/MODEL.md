@@ -1,0 +1,6 @@
+# Mathematical model
+For each clause enumerate its local assignments and count satisfying assignments with each variable true and false. Aggregate signed count differences divided by the number of local assignments. For ordinary distinct-variable 3-clauses this is exactly ±1/8 per occurrence, so the initial score is a scaled signed occurrence count, not a distinct global inference mechanism. Initialization is O(n+m) for bounded clause width, including array allocation; sorting and subsequent updates are additional costs.
+
+The adaptive prototype maintains variable activity a and two phase penalties p. On each falsified clause, for each participating variable i, a[i] <- 0.95*a[i]+0.125 and p[i][assigned_value] <- p[i][assigned_value]+0.125. It chooses an unassigned variable maximizing abs(initial_score)+activity and prefers true if initial_score+p[i][0]-p[i][1]>0. This is conflict-guided branching, not CDCL clause learning. The implementation scans unassigned variables, and includes selection time in update_ms. Node counts include recursive visits and immediate rejected branches.
+
+Related work to review: Braunstein, Mézard and Zecchina, Survey Propagation: An Algorithm for Satisfiability (https://arxiv.org/abs/cs/0212002); VSIDS (Chaff); Learning Rate Based Branching (https://dblp.org/rec/conf/sat/LiangGPC16.html). Novelty has not been established.
