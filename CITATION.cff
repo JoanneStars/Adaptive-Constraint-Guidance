@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you reference this experimental software, please cite the versioned repository."
+title: "Adaptive Constraint Guidance (ACG)"
+type: software
+authors:
+  - family-names: Jongeling
+    given-names: Joanne
+version: "4.3"
+date-released: 2026-12-04
+repository-code: "https://github.com/JoanneStars/Adaptive-Constraint-Guidance"
+url: "https://github.com/JoanneStars/Adaptive-Constraint-Guidance/tree/acg-v4.3-validated"
+commit: "3bb9945"
